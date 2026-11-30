@@ -97,21 +97,21 @@ header{position:sticky;top:0;z-index:50;background:rgba(37,34,37,.96);backdrop-f
 .biz{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,90px);align-items:center}
 .biz .copy{border-top:2px solid var(--gold);padding-top:28px}
 .biz img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
-.ebook{background:#0b0b0b;color:#f5efe7}
-.ebook .eyebrow{color:#F5C21B}
-.ebook .lead,.ebook p{color:#e7ddd0}
+.ebook{background:#252225;color:#fcf8f4}
+.ebook .eyebrow{color:#b49a67}
+.ebook .lead,.ebook p{color:#e9e2dc}
 .ebook-grid{display:grid;grid-template-columns:minmax(280px,380px) 1fr;gap:clamp(28px,5vw,70px);align-items:center}
 .ebook-cover{justify-self:center;max-width:340px;width:100%;transform:rotate(2deg);filter:drop-shadow(0 18px 34px rgba(0,0,0,.45))}
-.ebook-cover img{width:100%;display:block;border:1px solid #F5C21B;border-radius:4px}
+.ebook-cover img{width:100%;display:block;border:1px solid #b49a67;border-radius:4px}
 .ebook-title{max-width:14ch}
-.ebook-badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#F5C21B;margin-bottom:12px}
+.ebook-badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#b49a67;margin-bottom:12px}
 .ebook-sub{font:400 clamp(20px,2vw,28px)/1.15 'Instrument Serif',Georgia,serif;color:#fff;margin-bottom:14px}
-.ebook-price{font:400 clamp(42px,6vw,72px)/1 'Instrument Serif',Georgia,serif;color:#F5C21B;margin:24px 0 8px}
-.ebook-note{font-size:15px;color:#d8c9b6;margin-bottom:22px}
-.ebook .btn{background:#F5C21B;border-color:#F5C21B;color:#0b0b0b}
-.ebook .btn:hover{background:#e6b513}
-.ebook .btn.ghost{background:transparent;color:#F5C21B;border-color:#F5C21B}
-.ebook .btn.ghost:hover{background:rgba(245,194,27,.08)}
+.ebook-price{font:400 clamp(42px,6vw,72px)/1 'Instrument Serif',Georgia,serif;color:#fcf8f4;margin:24px 0 8px}
+.ebook-note{font-size:15px;color:#cfc6bf;margin-bottom:22px}
+.ebook .btn{background:#a94447;border-color:#a94447;color:#fff}
+.ebook .btn:hover{background:#923a3d}
+.ebook .btn.ghost{background:transparent;color:#fcf8f4;border-color:#fcf8f4}
+.ebook .btn.ghost:hover{background:rgba(255,255,255,.08)}
 .topics{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;margin:24px 0 0;padding:0;list-style:none}
 .topics li{padding:14px 0;border-bottom:1px solid rgba(252,248,244,.16)}
 .marquee{overflow:hidden;margin-top:36px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
